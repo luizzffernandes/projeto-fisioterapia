@@ -1,0 +1,77 @@
+import { Bone, Waves, Sparkles, ArrowRight } from 'lucide-react';
+import { Link } from 'react-router';
+
+const services = [
+  {
+    icon: Waves,
+    title: 'Terapia Manual',
+    description: 'Técnicas manuais especializadas para mobilização articular, liberação miofascial e tratamento de disfunções musculoesqueléticas com toque humanizado.',
+  },
+  {
+    icon: Bone,
+    title: 'Fisioterapia Ortopédica',
+    description: 'Reabilitação de lesões, pré e pós-operatório. Foco total na recuperação da sua mobilidade e no tratamento de dores articulares e fraturas.',
+  },
+  {
+    icon: Sparkles,
+    title: 'Ozonioterapia',
+    description: 'Tratamento auxiliar inovador que utiliza o ozônio para reduzir processos inflamatórios, aliviar dores crônicas e acelerar a regeneração tecidual.',
+  },
+];
+
+export function Services() {
+  return (
+    <div className="py-24 px-6 bg-[#FBFBFA]">
+      <div className="max-w-6xl mx-auto">
+        <div className="text-center mb-20">
+          <span className="text-emerald-700 font-medium tracking-widest uppercase text-xs">Excelência em Cuidado</span>
+          <h1 className="text-4xl md:text-5xl font-serif font-bold text-slate-900 mt-4 mb-6">
+            Especialidades Disponíveis
+          </h1>
+          <p className="text-lg text-slate-600 max-w-xl mx-auto italic">
+            Tratamentos focados na ciência do movimento e no alívio da dor.
+          </p>
+        </div>
+
+        {/* Grid de Serviços Reduzido */}
+        <div className="grid md:grid-cols-3 gap-8 mb-20">
+          {services.map((service, index) => (
+            <div
+              key={index}
+              className="group bg-white p-10 rounded-[2rem] border border-slate-100 hover:border-emerald-100 hover:shadow-xl hover:shadow-emerald-900/5 transition-all duration-500"
+            >
+              <div className="bg-emerald-50 w-14 h-14 rounded-2xl flex items-center justify-center mb-8 group-hover:bg-emerald-800 group-hover:text-white transition-colors duration-500">
+                <service.icon className="text-emerald-700 group-hover:text-white" size={28} />
+              </div>
+              <h3 className="text-xl font-bold text-slate-900 mb-4 font-serif">
+                {service.title}
+              </h3>
+              <p className="text-slate-600 leading-relaxed text-sm">
+                {service.description}
+              </p>
+            </div>
+          ))}
+        </div>
+
+        {/* Banner de CTA refinado */}
+        <div className="bg-emerald-900 rounded-[2.5rem] p-12 text-center text-white relative overflow-hidden shadow-2xl">
+          <div className="relative z-10">
+            <h2 className="text-2xl md:text-3xl font-serif font-bold mb-4">
+              Plano de Tratamento Individualizado
+            </h2>
+            <p className="text-emerald-100/80 mb-8 max-w-2xl mx-auto">
+              Cada sessão é planejada após uma avaliação criteriosa, garantindo que você receba exatamente o que seu corpo precisa para evoluir.
+            </p>
+            <Link
+              to="/contato"
+              className="inline-flex items-center gap-2 bg-white text-emerald-900 px-10 py-4 rounded-full font-bold hover:bg-emerald-50 transition-all"
+            >
+              Agendar Avaliação
+              <ArrowRight size={18} />
+            </Link>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}

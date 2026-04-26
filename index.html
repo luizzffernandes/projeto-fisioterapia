@@ -1,0 +1,125 @@
+import { Link } from 'react-router';
+import { ArrowRight, Award, Users, Heart, Sparkles } from 'lucide-react';
+
+export function Home() {
+  return (
+    <div className="font-sans text-slate-800 bg-[#FBFBFA]">
+      {/* Hero Section - Centralizada e Minimalista */}
+      <section className="relative py-28 px-6">
+        <div className="max-w-4xl mx-auto text-center relative z-10">
+          <span className="inline-block px-4 py-1 rounded-full bg-emerald-100 text-emerald-700 text-sm font-medium mb-6">
+            Atendimento Especializado e Humanizado
+          </span>
+          <h1 className="text-5xl lg:text-7xl font-serif font-bold text-slate-900 leading-tight mb-8">
+            Reabilite seu corpo, <br />
+            <span className="text-emerald-700 italic font-medium">viva sem limitações.</span>
+          </h1>
+          <p className="text-xl text-slate-600 mb-10 max-w-2xl mx-auto leading-relaxed">
+            Dedicada a devolver sua mobilidade e conforto através de uma fisioterapia baseada em ciência e cuidado individualizado em cada sessão.
+          </p>
+          <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
+            <Link
+              to="/contato"
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-emerald-800 text-white px-10 py-4 rounded-full font-semibold hover:bg-emerald-900 transition-all shadow-lg hover:shadow-emerald-200/50"
+            >
+              Agendar minha avaliação
+              <ArrowRight size={18} />
+            </Link>
+            <Link
+              to="/servicos"
+              className="w-full sm:w-auto inline-flex items-center justify-center bg-white text-emerald-800 px-10 py-4 rounded-full font-semibold hover:bg-slate-50 transition-colors border border-emerald-100"
+            >
+              Conhecer tratamentos
+            </Link>
+          </div>
+        </div>
+      </section>
+
+      {/* Stats Section - Integrada ao fundo */}
+      <section className="py-12 px-6">
+        <div className="max-w-5xl mx-auto bg-white rounded-3xl p-12 shadow-sm border border-slate-100 grid grid-cols-1 md:grid-cols-3 gap-12">
+          {[
+            { icon: Award, label: "Anos de Prática", value: "5+" },
+            { icon: Users, label: "Pacientes Atendidos", value: "50+" },
+            { icon: Heart, label: "Satisfação", value: "95%" },
+          ].map((stat, i) => {
+            const Icon = stat.icon;
+            return (
+              <div key={i} className="text-center">
+                <div className="mb-4 text-emerald-700 flex justify-center">
+                  <Icon size={40} />
+                </div>
+                <p className="text-3xl font-bold text-slate-900 mb-2">{stat.value}</p>
+                <p className="text-slate-600">{stat.label}</p>
+              </div>
+            );
+          })}
+        </div>
+      </section>
+
+      {/* Seção de Benefícios */}
+      <section className="py-20 px-6 bg-white">
+        <div className="max-w-6xl mx-auto">
+          <div className="text-center mb-16">
+            <h2 className="text-4xl font-serif font-bold text-slate-900 mb-4">
+              Por que fazer fisioterapia?
+            </h2>
+            <p className="text-lg text-slate-600 max-w-2xl mx-auto">
+              Movimento é vida e a fisioterapia é o caminho para recuperar sua liberdade.
+            </p>
+          </div>
+
+          <div className="grid md:grid-cols-3 gap-8">
+            {[
+              {
+                icon: Heart,
+                title: 'Atendimento Humanizado',
+                description: 'Cada paciente é único. Um plano de tratamento exclusivo para você.'
+              },
+              {
+                icon: Sparkles,
+                title: 'Técnicas Modernas',
+                description: 'Protocolos atualizados baseados em evidências científicas para resultados efetivos.'
+              },
+              {
+                icon: Users,
+                title: 'Acompanhamento Contínuo',
+                description: 'Suporte completo durante todo o processo de reabilitação e além.'
+              }
+            ].map((benefit, index) => {
+              const Icon = benefit.icon;
+              return (
+                <div key={index} className="bg-slate-50 p-8 rounded-2xl hover:bg-emerald-50 transition-colors group">
+                  <div className="mb-4 p-4 bg-white rounded-xl w-fit group-hover:bg-emerald-700 transition-colors">
+                    <Icon className="text-emerald-700 group-hover:text-white transition-colors" size={32} />
+                  </div>
+                  <h3 className="text-xl font-bold text-slate-900 mb-3">{benefit.title}</h3>
+                  <p className="text-slate-600 leading-relaxed">{benefit.description}</p>
+                </div>
+              );
+            })}
+          </div>
+        </div>
+      </section>
+
+      {/* Seção CTA */}
+      <section className="py-20 px-6 bg-gradient-to-br from-emerald-700 to-emerald-900">
+        <div className="max-w-4xl mx-auto text-center text-white">
+          <h2 className="text-4xl font-serif font-bold mb-6">
+            Pronto para recuperar sua qualidade de vida?
+          </h2>
+          <p className="text-lg mb-8 text-emerald-100">
+            Agende uma avaliação sem compromisso.
+          </p>
+          <Link
+            to="/contato"
+            className="inline-flex items-center gap-2 bg-white text-emerald-800 px-8 py-4 rounded-full font-semibold hover:bg-emerald-50 transition-all shadow-xl"
+          >
+            Falar com a fisioterapeuta
+            <ArrowRight size={18} />
+          </Link>
+        </div>
+      </section>
+    </div>
+  );
+}

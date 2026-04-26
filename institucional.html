@@ -1,0 +1,172 @@
+import { Award, Heart, Users, Target, CheckCircle } from 'lucide-react';
+
+export function Institutional() {
+  return (
+    <div className="min-h-screen bg-gray-50 py-16 px-6">
+      <div className="max-w-4xl mx-auto">
+        {/* Header */}
+        <div className="text-center mb-16">
+          <h1 className="text-4xl font-bold text-gray-900 mb-4">
+            Sobre Mim
+          </h1>
+          <p className="text-lg text-gray-600">
+            Conheça minha história, missão e valores
+          </p>
+        </div>
+
+        {/* Mission and Vision */}
+        <div className="bg-white rounded-xl shadow-md p-8 mb-8">
+          <div className="flex items-center gap-3 mb-6">
+            <Target className="text-teal-600" size={32} />
+            <h2 className="text-2xl font-bold text-gray-900">
+              Missão
+            </h2>
+          </div>
+          <p className="text-lg text-gray-700 mb-6">
+            Proporcionar cuidados fisioterapêuticos de excelência, utilizando técnicas modernas e tratamento humanizado para devolver qualidade de vida e bem-estar aos pacientes.
+          </p>
+
+          <div className="flex items-center gap-3 mb-6 mt-8">
+            <Heart className="text-teal-600" size={32} />
+            <h2 className="text-2xl font-bold text-gray-900">
+              Visão
+            </h2>
+          </div>
+          <p className="text-lg text-gray-700">
+            Ser referência em fisioterapia na região, reconhecida pela qualidade dos tratamentos e pelo cuidado individualizado com cada paciente.
+          </p>
+        </div>
+
+        {/* Professional Info */}
+        <div className="bg-white p-8 rounded-xl shadow-md border border-gray-100 mb-16">
+          <div className="flex items-center gap-3 mb-6">
+            <Award className="text-teal-600" size={32} />
+            <h2 className="text-2xl font-bold text-gray-900">
+              Dra. Maria E. Garcia
+            </h2>
+          </div>
+          <p className="text-lg text-gray-700 mb-4">
+            Fisioterapeuta graduada pela Univali, dedicada ao cuidado integral da saúde musculoesquelética, ultilizando recursos como pilates, terapia manual, ozonioterapia e técnicas complementares.
+          </p>
+          <div className="mt-6">
+            <h3 className="font-semibold text-gray-900 mb-3">Formação e Especializações:</h3>
+            <ul className="space-y-2 text-gray-700">
+              <li className="flex items-start gap-2">
+                <CheckCircle className="text-teal-600 flex-shrink-0 mt-1" size={18} />
+                <span>Graduação em Fisioterapia - Univali</span>
+              </li>
+              <li className="flex items-start gap-2">
+                <CheckCircle className="text-teal-600 flex-shrink-0 mt-1" size={18} />
+                <span>E-Formação módulo básico do Conceito Muligan -Muligan Manual Therapy Concept
+
+</span>
+              </li>
+              <li className="flex items-start gap-2">
+                <CheckCircle className="text-teal-600 flex-shrink-0 mt-1" size={18} />
+                <span>Certificação em Pilates Terapêutico</span>
+              </li>
+              <li className="flex items-start gap-2">
+                <CheckCircle className="text-teal-600 flex-shrink-0 mt-1" size={18} />
+                <span>Curso de reabilitação do complexo articular do ombro-Instituto Lorem</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        {/* Differentials */}
+        <div>
+          <h2 className="text-3xl font-bold text-gray-900 mb-8">
+            Diferenciais
+          </h2>
+          <div className="grid md:grid-cols-2 gap-6">
+            <div className="flex gap-4">
+              <CheckCircle className="text-teal-600 flex-shrink-0" size={24} />
+              <div>
+                <h3 className="font-semibold text-gray-900 mb-2">
+                  Atendimento Personalizado
+                </h3>
+                <p className="text-gray-600">
+                  Cada paciente recebe um plano de tratamento único, desenvolvido especificamente para suas necessidades
+                </p>
+              </div>
+            </div>
+
+            <div className="flex gap-4">
+              <CheckCircle className="text-teal-600 flex-shrink-0" size={24} />
+              <div>
+                <h3 className="font-semibold text-gray-900 mb-2">
+                  Técnicas Modernas
+                </h3>
+                <p className="text-gray-600">
+                  As mais recentes técnicas e equipamentos para garantir os melhores resultados
+                </p>
+              </div>
+            </div>
+
+            <div className="flex gap-4">
+              <CheckCircle className="text-teal-600 flex-shrink-0" size={24} />
+              <div>
+                <h3 className="font-semibold text-gray-900 mb-2">
+                  Acompanhamento Contínuo
+                </h3>
+                <p className="text-gray-600">
+                  Monitoramento do seu progresso de perto e ajustamos o tratamento conforme necessário
+                </p>
+              </div>
+            </div>
+
+            <div className="flex gap-4">
+              <CheckCircle className="text-teal-600 flex-shrink-0" size={24} />
+              <div>
+                <h3 className="font-semibold text-gray-900 mb-2">
+                  Ambiente Acolhedor
+                </h3>
+                <p className="text-gray-600">
+                  Clínica equipada e preparada para proporcionar conforto durante todo o tratamento
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        {/* Values */}
+        <div className="mt-16 bg-gradient-to-br from-teal-50 to-white rounded-xl p-8">
+          <h2 className="text-3xl font-bold text-gray-900 mb-6 text-center">
+            Valores
+          </h2>
+          <div className="grid md:grid-cols-3 gap-6 text-center">
+            <div>
+              <div className="mx-auto mb-3 p-3 bg-teal-100 rounded-full w-fit">
+                <Heart className="text-teal-700" size={28} />
+              </div>
+              <h3 className="font-semibold text-gray-900 mb-2">Empatia</h3>
+              <p className="text-gray-600 text-sm">
+                Compreensão e respeito as necessidades de cada paciente
+              </p>
+            </div>
+
+            <div>
+              <div className="mx-auto mb-3 p-3 bg-teal-100 rounded-full w-fit">
+                <Award className="text-teal-700" size={28} />
+              </div>
+              <h3 className="font-semibold text-gray-900 mb-2">Excelência</h3>
+              <p className="text-gray-600 text-sm">
+                Buscar sempre os melhores resultados em cada atendimento
+              </p>
+            </div>
+
+            <div>
+              <div className="mx-auto mb-3 p-3 bg-teal-100 rounded-full w-fit">
+                <Users className="text-teal-700" size={28} />
+              </div>
+              <h3 className="font-semibold text-gray-900 mb-2">Compromisso</h3>
+              <p className="text-gray-600 text-sm">
+                Dedicação total à recuperação e bem-estar
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}
